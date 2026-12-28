@@ -6,6 +6,8 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 # AGENTS.md
 
+AI is welcome here, see [AI_POLICY.md](AI_POLICY.md).
+
 ## Project Overview
 - This repository is a browser-based PDF editor app.
 - App code lives in `src/`; app tests live in `tests/`; docs live in `docs/`.
